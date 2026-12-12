@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffea</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="header" data-js="menu">
+    <div class="header__container">
+      <a class="logo" href="#top">COFFEA</a>
+
+      <nav class="nav">
+        <a href="#" class="nav__link">HOME</a>
+        <a href="#menu" class="nav__link">COFFEE</a>
+        <a href="#menu" class="nav__link">BAKERY</a>
+        <a href="#shop" class="nav__link">SHOP</a>
+
+        <div class="nav__dropdown dropdown">
+          <a href="#" class="nav__link dropdown__toggle">ABOUT<span class="dropdown__arrow">▾</span></a>
+          <ul class="dropdown__menu">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+
+        <a href="#login" class="nav__link">LOGIN</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button">
+          <img src="img/search.png" alt="Search" width="40" height="40">
+        </button>
+        <button class="menu-button" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero__container">
+        <div class="hero__content">
+          <p class="hero__eyebrow">WELCOME</p>
+          <h1 class="hero__title">We serve the<br>richest coffee in<br>the city!</h1>
+          <p class="hero__text">Every cup is carefully crafted to awaken your senses and warm your soul</p>
+          <button class="btn btn--white" type="button" data-js="open-modal">Order Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= СЛАЙДЕР: КОФЕ ================= -->
+    <section class="section slider-section" data-js="slider">
+      <h2 class="section-title">OUR SPECIAL COFFEE</h2>
+      <div class="slider-wrapper">
+        <button class="slider-btn slider-btn--prev" type="button"></button>
+
+        <div class="slider-track">
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/classic-espresso.jpg" alt="Classic Espresso">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Classic Espresso</h3>
+              <p class="product-card__desc">A bold and intense single shot of our signature dark roast</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/caramel-macchiato.jpg" alt="Caramel Macchiato">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Caramel Macchiato</h3>
+              <p class="product-card__desc">Milk with vanilla syrup, marked with espresso and topped with a thick layer of caramel drizzle</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/flat-white.jpg" alt="Flat White">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Flat White</h3>
+              <p class="product-card__desc">Rich double espresso topped with silky steamed milk</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/mocha-delight.jpg" alt="Mocha Delight">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Mocha Delight</h3>
+              <p class="product-card__desc">A decadent blend of espresso, steamed milk, and premium cocoa, topped with whipped cream</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <button class="slider-btn slider-btn--next" type="button"></button>
+      </div>
+    </section>
+
+    <!-- ================= СЛАЙДЕР: ДЕСЕРТЫ ================= -->
+    <section class="section slider-section" data-js="slider">
+      <h2 class="section-title">OUR SPECIAL DESSERT</h2>
+      <div class="slider-wrapper">
+        <button class="slider-btn slider-btn--prev" type="button"></button>
+
+        <div class="slider-track">
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/tiramisu.jpg" alt="Classic Tiramisu">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Classic Tiramisu</h3>
+              <p class="product-card__desc">Traditional Italian dessert with coffee-soaked ladyfingers, mascarpone cheese, and a dusting of cocoa powder</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/croissant.jpg" alt="Almond Croissant">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Almond Croissant</h3>
+              <p class="product-card__desc">Golden, flaky pastry filled with rich almond cream and topped with toasted sliced almonds</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/chocolate-cake.jpg" alt="Chocolate Cake">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Chocolate Cake</h3>
+              <p class="product-card__desc">Rich, moist chocolate cake layered with silky fudge frosting</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="img/cheesecake.jpg" alt="Blueberry Cheesecake">
+              <button class="fav-btn" type="button"></button>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Blueberry Cheesecake</h3>
+              <p class="product-card__desc">Creamy New York-style cheesecake baked to perfection and topped with a sweet blueberry</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">Rs. 200</span>
+                <button class="btn btn--dark btn--small" type="button" data-js="open-modal">Order Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <button class="slider-btn slider-btn--next" type="button"></button>
+      </div>
+    </section>
+
+    <!-- ================= CTA БАННЕР ================= -->
+    <section class="cta-banner">
+      <div class="cta-banner__img cta-banner__img--left">
+        <img src="img/hand-beans.png" alt="Hand pours out coffee beans">
+      </div>
+
+      <div class="cta-banner__content">
+        <h2 class="cta-banner__title">Check Out Our Best<br>Coffee Beans</h2>
+        <button class="btn btn--dark cta-banner__btn" type="button">Explore Our Products <span>&gt;&gt;</span></button>
+      </div>
+
+      <div class="cta-banner__img cta-banner__img--right">
+        <img src="img/beans.png" alt="Coffee beans">
+      </div>
+    </section>
+
+    <!-- ================= ТАБЫ ================= -->
+    <section class="section" id="menu" data-js="tabs">
+      <div class="menu-container">
+        <h2 class="section-title">DISCOVER OUR MENU</h2>
+
+        <div class="tabs-nav">
+          <button type="button" class="tab-btn is-active" data-tab="hot-coffee">Hot Coffee</button>
+          <button type="button" class="tab-btn" data-tab="cold-drinks">Cold Drinks</button>
+          <button type="button" class="tab-btn" data-tab="bakery">Bakery</button>
+        </div>
+
+        <div class="tab-panel is-active" id="hot-coffee">
+          <div class="grid-3">
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Espresso</h3>
+                <p class="product-card__desc">Rich and bold single shot of our signature blend</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 150</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Cappuccino</h3>
+                <p class="product-card__desc">Espresso with steamed milk and thick foam</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 200</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Latte</h3>
+                <p class="product-card__desc">Smooth espresso with plenty of steamed milk</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 220</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="cold-drinks" hidden>
+          <div class="grid-3">
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Iced Americano</h3>
+                <p class="product-card__desc">Chilled espresso with cold water and ice</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 180</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Iced Latte</h3>
+                <p class="product-card__desc">Espresso, cold milk, and ice cubes</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 240</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Cold Brew</h3>
+                <p class="product-card__desc">Slow-steeped for 12 hours for a smooth, rich flavor</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 260</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="bakery" hidden>
+          <div class="grid-3">
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Croissant</h3>
+                <p class="product-card__desc">Buttery, flaky pastry baked fresh daily</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 120</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Cinnamon Roll</h3>
+                <p class="product-card__desc">Soft sweet roll swirled with cinnamon and cream cheese glaze</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 160</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Chocolate Muffin</h3>
+                <p class="product-card__desc">Rich double-chocolate muffin loaded with dark chocolate chunks</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">Rs. 140</span>
+                  <button type="button" class="btn btn--dark btn--small" data-js="open-modal">Order</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= АККОРДЕОН ================= -->
+    <section class="section faq-section" data-js="accordion" id="faq">
+      <h2 class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+      <div class="faq-container">
+        <article class="faq-item is-open">
+          <button class="faq-question" type="button">
+            How do you source your coffee beans?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer">
+            <p>We source 100% Arabica beans directly from sustainable farms in Ethiopia, Colombia, and Brazil. We ensure fair trade practices and roast them locally to guarantee maximum freshness.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-question" type="button">
+            Do you offer dairy-free milk options?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p>Absolutely! We offer premium oat, almond, and soy milk alternatives for any of our coffee beverages at no additional cost.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-question" type="button">
+            Can I book a table for a large group?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p>Yes, we accept reservations for groups of 6 or more. Please contact us at least 24 hours in advance by phone so we can prepare a comfortable spot for you.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= ОТЗЫВЫ ================= -->
+    <section class="section testimonials-section" id="reviews" data-js="reviews">
+      <div class="menu-container">
+        <p class="hero__eyebrow" style="color: #888;">Come and Join</p>
+        <h2 class="section-title">OUR HAPPY CUSTOMERS</h2>
+
+        <div class="testimonials-wrapper">
+          <div class="testimonials-track">
+            <article class="review-card">
+              <div class="review-header">
+                <img src="img/Jenkins.jpg" alt="Sarah Jenkins" class="review-avatar">
+                <div>
+                  <h4 class="review-name">Sarah Jenkins</h4>
+                  <p class="review-role">Regular Customer</p>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">The Flat White here is absolute perfection. The atmosphere is cozy, the Wi-Fi is fast, and the staff is always so welcoming. My favorite spot in the city!</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-header">
+                <img src="img/Chen.jpg" alt="Michael Chen" class="review-avatar">
+                <div>
+                  <h4 class="review-name">Michael Chen</h4>
+                  <p class="review-role">Food Blogger</p>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">I've tried coffee shops all over town, but Coffea's cold brew and almond croissant are unmatched. Highly recommended for any true coffee lover.</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-header">
+                <img src="img/Thompson.jpg" alt="Emma Thompson" class="review-avatar">
+                <div>
+                  <h4 class="review-name">Emma Thompson</h4>
+                  <p class="review-role">Freelancer</p>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">A great place to work remotely. Plenty of outlets, comfortable seating, and the Mocha Delight keeps me energized all day long. 5/5!</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-header">
+                <img src="img/Davis.jpg" alt="Olivia Davis" class="review-avatar">
+                <div>
+                  <h4 class="review-name">Olivia Davis</h4>
+                  <p class="review-role">Designer</p>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">Love their oat milk latte and tiramisu! The interior is super aesthetic and calm, perfect for reading a book on Sunday morning.</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-header">
+                <img src="img/Kim.jpg" alt="Daniel Kim" class="review-avatar">
+                <div>
+                  <h4 class="review-name">Daniel Kim</h4>
+                  <p class="review-role">Architect</p>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">Best espresso beans in town. I always grab a bag for my home machine on my way to the office. Never disappoints.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="slider-dots"></div>
+      </div>
+    </section>
+
+    <!-- ================= ФОРМА ================= -->
+    <section class="section form-section" id="contact">
+      <h2 class="section-title">CONTACT US</h2>
+      <form class="contact-form" data-js="form" novalidate>
+        <label class="form-field">
+          <span>Your name</span>
+          <input type="text" name="name" placeholder="John Doe">
+        </label>
+        <label class="form-field">
+          <span>Email</span>
+          <input type="email" name="email" placeholder="coffea@example.com">
+        </label>
+        <label class="form-checkbox">
+          <input type="checkbox" name="agreement">
+          <span>I consent to the processing of my data</span>
+        </label>
+        <button type="submit" class="btn btn--dark">Send</button>
+        <p class="form-message" data-js="form-message"></p>
+      </form>
+    </section>
+
+    <!-- ================= ПОДПИСКА ================= -->
+    <section class="newsletter-section">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title">Join in and get 15% off!</h2>
+        <p class="newsletter-subtitle">Subscribe to our newsletter and receive a 15% discount code for your first order.</p>
+        <form class="newsletter-form" action="#">
+          <input type="email" id="newsletter-email" placeholder="Email address" required>
+          <button type="submit" class="btn btn--dark">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= ФУТЕР ================= -->
+  <footer class="footer-main">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a class="logo footer-logo" href="#top">coffea</a>
+      </div>
+      <div class="footer-col">
+        <h3>PRIVACY</h3>
+        <ul>
+          <li><a href="#">Terms of use</a></li>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>SERVICES</h3>
+        <ul>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Order ahead</a></li>
+          <li><a href="#">Menu</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>ABOUT US</h3>
+        <ul>
+          <li><a href="#">Find a location</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Out story</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>INFORMATION</h3>
+        <ul>
+          <li><a href="#">Plans & pricing</a></li>
+          <li><a href="#">Sell your products</a></li>
+          <li><a href="#">Jobs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-socials">
+        <h3>SOCIAL MEDIA</h3>
+        <div class="socials">
+          <a href="#">X</a>
+          <a href="#">◎</a>
+          <a href="#">f</a>
+          <a href="#">in</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Диагностика: <strong data-js-status>проверяем подключение…</strong></p>
+    </div>
+  </footer>
+
+  <!-- ================= МОДАЛЬНОЕ ОКНО ================= -->
+  <dialog class="modal" data-js="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" type="button">&times;</button>
+      <h2 class="modal-title">Quick Order</h2>
+      <p class="modal-text">Please enter your name, and we will prepare your order shortly.</p>
+      <form>
+        <input type="text" id="modal-name" placeholder="Your Name" required class="modal-input">
+        <button type="submit" class="btn btn--dark w-100">Confirm Order</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ================= COOKIE BANNER ================= -->
+  <div class="cookie-banner" data-js="cookie">
+    <p>We use cookies to improve your experience. By clicking "Accept", you agree to our use of cookies.</p>
+    <button class="btn btn--dark btn--small" type="button" data-js="cookie-accept">Accept</button>
+  </div>
+
+</body>
+</html>
